@@ -1,0 +1,3 @@
+# Introduction
+
+Currently this document is a placeholder for [ISSUE-13 Produce use case as demonstrating driver for using SWEET](https://github.com/ESIPFed/sweet/issues/13). Eventually however, it will provide documentation demonstrating clear usage of SWEET as a resource which feeds into a larger system or system of systems e.g. [use of semantics within search engines](https://esipfed.github.io/stc/UseCases/STCUseCasesAndRequirements.html#SemanticSearchEngine) as demonstrated within our community generated [Semantic Technologies Group Semantic Repository Implementation (SRI) Use Cases & Requirements (UCR)](https://esipfed.github.io/stc/UseCases/STCUseCasesAndRequirements.html).
