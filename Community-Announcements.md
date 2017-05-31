@@ -51,9 +51,15 @@ XXX
 (On behalf of the ESIP Semantic Technologies Committee)
 
 [0] http://wiki.esipfed.org/index.php/Semantic_Technologies
+
 [1] https://github.com/ESIPFed
+
 [2] https://github.com/ESIPFed/sweet 
+
 [3] https://www.apache.org/licenses/LICENSE-2.0
+
 [4] https://github.com/ESIPFed/sweet#how-to-work-with-us-on-github
+
 [5] http://lists.esipfed.org/mailman/listinfo/esip-semanticweb
+
 [6] https://github.com/ESIPFed/sweet/issues/3
