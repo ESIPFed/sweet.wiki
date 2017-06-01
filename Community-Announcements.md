@@ -3,7 +3,7 @@ This page acts as a collection of community-wide announcements for various reaso
 
 ## Call for Subject Matter Experts to Join the Semantic Web for Earth and Environmental Terminology (SWEET) Governance Panel
 
-To: <esip-all@lists.esipfed.org>
+To: <esip-all@lists.esipfed.org> <esip-all Slack channel>
 Title: Call for Subject Matter Experts to Join the Semantic Web for Earth and Environmental Terminology (SWEET) Governance Panel
 
 Hello all ESIP'ers,
