@@ -31,7 +31,7 @@ _Integrative Topics_
 
  * Natural Phenomena (Macroscale e.g. ecological, physical)
  * Human Activity (commerce, decisions, environment, jurisdiction, research)
- * Data (provenance, formats, modeling, products, services, analysis, geospatial, reduction, validation processing)
+ * Data (provenance, formats, modeling, products, services, analysis, geospatial, reduction, validation, processing)
 
 _Faceted Topics_
 
