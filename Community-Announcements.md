@@ -29,9 +29,9 @@ The Semantic Technologies Committee is extending an open invitation to ALL inter
 
 _Integrative Topics_
 
- * Natural Phenomena (Macroscale)
- * Human Activity
- * Data
+ * Natural Phenomena (Macroscale e.g. ecological, physical)
+ * Human Activity (commerce, decisions, environment, jurisdiction, research)
+ * Data (provenance, formats, modeling, products, services, analysis, geospatial, reduction, validation processing)
 
 _Faceted Topics_
 
