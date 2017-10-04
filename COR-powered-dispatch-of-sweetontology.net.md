@@ -2,7 +2,7 @@ The Apache settings to dispatch requests against http://sweetontology.net are de
 
 ### Status
 
-Note, only non-HTML formats are handled at the moment. This should in general be appropriate for requests from typical semantic tools and applications, e.g., Protege, TopBraid Composer.
+Note, only non-HTML formats are handled at the moment. This should in general be appropriate for requests from typical semantic tools and applications, e.g., Protégé, TopBraid Composer.
 
 **HTML dispatch?**
 
@@ -14,7 +14,7 @@ If HTML dispatch is also desired, that is, when the `sweetontology.net`-based UR
 
 The redirection option should be rather straightforward to enable. However, the proxy dispatch might be significantly more involved due to the nature of the COR front-end implementation (which relies on several resources that should also be mapped appropriately). 
 
-In summary, input is welcome regarding the desired HTML dispatch, and in general about any issues or enhancements.
+In summary, **input is welcome** regarding the desired HTML dispatch, and in general about any issues or enhancements.
 
 ----
 ## COR-enabled dispatch of requests against http://sweetontology.net
@@ -33,11 +33,11 @@ The Apache settings for purposes of resolving requests against sweetontology.net
 </VirtualHost>
 ```
 
-**Brief explanation**
+**Explanation**
 
 - As a placeholder, I created `/var/www/html/sweetontology.net/index.html` and set a corresponding alias for resolution of the domain name itself, http://sweetontology.net. 
 
-    > Such base name request could be used to provide general information about SWEET, etc. Or a simple redirect can set indicated.
+    > Such base name request could be used to provide general information about SWEET, etc. Or a simple redirect can also be indicated.
 
 - Because of the subsequent rule, to avoid confusion in case of requests to `http://sweetontology.net/ont` or `http://sweetontology.net/ont/*` (`/ont` is where COR is deployed on `cor.esipfed.org`), I set a rule to simply respond with 404. Without this rule, this `/ont/*` request would be processed by the subsequent rule, resulting in some unintended partial dispatch by the COR, which should simply be avoided.
 
