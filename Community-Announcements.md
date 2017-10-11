@@ -20,7 +20,9 @@ You can download SWEET from the official SWEET Github releases page [2], please 
 For further information on SWEET Community and Development please see [4]. This resource can also be used for community discussion as well as reporting technical issues.
 
 Thank you,
+
 Lewis
+
 (On behalf of ESIP Semantic Technologies Committee)
 
 [0] http://wiki.esipfed.org/index.php/Semantic_Technologies
