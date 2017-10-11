@@ -24,9 +24,13 @@ Lewis
 (On behalf of ESIP Semantic Technologies Committee)
 
 [0] http://wiki.esipfed.org/index.php/Semantic_Technologies
+
 [1] https://github.com/ESIPFed/sweet
+
 [2] https://github.com/ESIPFed/sweet/releases
+
 [3] http://cor.esipfed.org/
+
 [4] https://github.com/ESIPFed/sweet/blob/master/README.md#community
 
 ## Call for Subject Matter Experts to Join the Semantic Web for Earth and Environmental Terminology (SWEET) Governance Panel
