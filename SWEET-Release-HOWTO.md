@@ -1,6 +1,6 @@
 # Purpose and intended audience
 
-This document is purposed for SWEET release managers. It was originally compiled by Lewis John McGibbney <lewis dot j dot mcgibbney at jpl dot nasa dot gov> so issues should be reported to him.
+This document is purposed for SWEET release managers. It was originally compiled by Lewis John McGibbney <lewis dot j dot mcgibbney at jpl dot nasa dot gov> so issues should be reported to him. The document is based off of the [official Github release documentation](https://help.github.com/articles/creating-releases/).
 
 # Introduction
 The SWEET release procedure is not a difficult process but it is structured. The document provides all the resources, commands, etc. required to prepare and make the release and ensure that the community know what is going on along the way. It is encouraged for release managers to be familiarized with the terminal such that they can execute commands remotely.
@@ -22,4 +22,19 @@ $ find . -name '*.ttl' -print0 | xargs -0 sed -i "" "s/owl:versionInfo \"3\"/owl
 ```
 Basically, the above command prints out all Turtle files and then merely makes a string substitution to update the version number. Make sure you change the ```3``` and ```3.0.0``` to whatever the release version is you are trying to make.
 
-Once you have done this, 
+Once you have done this, commit the changes to master branch and push the changes to the remote origin master branch.
+
+# Tag the release
+Creating an annotated tag in Git is simple. The easiest way is to specify ```-a``` when you run the tag command:
+```
+$ git tag -a v3.0.0 -m "SWEET version 3.0.0"
+```
+Then push your tag to remote origin 
+```
+$ git push origin v3.0.0
+Counting objects: 1, done.
+Writing objects: 100% (1/1), 182 bytes | 0 bytes/s, done.
+Total 1 (delta 0), reused 0 (delta 0)
+To https://github.com/ESIPFed/sweet.git
+ * [new tag]         v3.0.0 -> v3.0.0
+```
