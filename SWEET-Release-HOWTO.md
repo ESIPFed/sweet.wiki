@@ -38,3 +38,22 @@ Total 1 (delta 0), reused 0 (delta 0)
 To https://github.com/ESIPFed/sweet.git
  * [new tag]         v3.0.0 -> v3.0.0
 ```
+
+# Create the release 
+Now navigate to the [tags](https://github.com/ESIPFed/sweet/tags) area and click on the right hand side edit release notes for the version you are trying to release. From here, paste in a message which directs users to the issues related tot eh closed milestone for the release you are trying to make. An example can be seen at the [SWEET v3.0.0 release notes](https://github.com/ESIPFed/sweet/releases/tag/v3.0.0).
+
+Once you have augmented the release notes, you can progress to make the official release from the same interface as the release notes e.g. Release.
+
+# Forge a release announcement
+Please make a new entry at the [Community Announcements wiki page](https://github.com/ESIPFed/sweet/wiki/Community-Announcements) an example can be seen [here](https://github.com/ESIPFed/sweet/wiki/Community-Announcements#release-semantic-web-for-earth-and-environmental-terminology-sweet-ontology-suite-v300-release).
+
+# Make an Announcement
+As release manager it is absolutely down to you to ensure that as many people as possible know about the release. This involves, but is not limited to
+ * esip-semanticweb@lists.esipfed.org
+ * esip-all@lists.esipfed.org
+ * ESIP Monday announcements e.g. contact Annie Bryant Burgess with the release announcement
+ * possibly relevant W3C + OGC lists
+ * append new lists here...
+
+# Any problems?
+Contact Lewis John McGibbney at <lewis dot j dot mcgibbney at jpl dot nasa dot gov>
