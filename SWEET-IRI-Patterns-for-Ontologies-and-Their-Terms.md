@@ -2,7 +2,7 @@ _**Note to Readers**_
 
 This document is overwhelmingly based off of documentation present on the [Center for Expanded Data Annotation and Retrieval (CEDAR)](https://metadatacenter.org/recommended-iri-patterns-ontologies-and-their-terms) Website.  The documentation is primarily maintained by John Graybeal, we thank him for formalizing the content for use in SWEET.
 
-The document does not reflect the official recommendation of the CEDAR project or its funders.
+The document does not reflect the official recommendation of the CEDAR project or its funders; in fact, it originate with the Marine Metadata Interoperability project, and is re-hosted on the CEDAR site as a courtesy.
 
 # IRIs: Opaque vs Transparent, Label vs Concept
 
