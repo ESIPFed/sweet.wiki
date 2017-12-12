@@ -1,25 +1,13 @@
-The Apache settings to dispatch requests against http://sweetontology.net are described below.
+The Apache settings to dispatch requests against `http://sweetontology.net` are described below.
 
-### Status
-
-Note, only non-HTML formats are handled at the moment. This should in general be appropriate for requests from typical semantic tools and applications, e.g., Protégé, TopBraid Composer.
-
-**HTML dispatch?**
-
-If HTML dispatch is also desired, that is, when the `sweetontology.net`-based URL is entered in a typical browser (and in general, when the client application explicitly requests HTML via content negotiation or format parameter), the options include:
-
-- **redirect** to corresponding dispatch at the COR. For example, if the user enters http://sweetontology.net/reprDataProduct in a browser, then it gets redirected to http://cor.esipfed.org/ont?iri=http://sweetontology.net/reprDataProduct.
-
-- **proxy** dispatch, so http://sweetontology.net/reprDataProduct is transparently handled as with http://cor.esipfed.org/ont?iri=http://sweetontology.net/reprDataProduct (i.e., with no change in the originally requested URL).
-
-The redirection option should be rather straightforward to enable. However, the proxy dispatch might be significantly more involved due to the nature of the COR front-end implementation (which relies on several resources that should also be mapped appropriately). 
-
-In summary, **input is welcome** regarding the desired HTML dispatch, and in general about any issues or enhancements.
+**Status** 2017-12-12
+- [x] Semantic serializations (https://github.com/ESIPFed/sweet/issues/51)
+- [ ] HTML dispatch (https://github.com/ESIPFed/sweet/issues/70)
 
 ----
-## COR-enabled dispatch of requests against http://sweetontology.net
+## COR-enabled dispatch of requests against `http://sweetontology.net`
 
-The Apache settings for purposes of resolving requests against sweetontology.net via the COR, are captured in `/etc/httpd/conf.d/sweetontology.conf` on the same GMU/ECITE server where the COR is deployed:
+The Apache settings for purposes of resolving requests against `sweetontology.net` via COR are captured in `/etc/httpd/conf.d/sweetontology.conf` on the same GMU/ECITE server where the COR is deployed:
 
 ```apache
 <VirtualHost *:80>
