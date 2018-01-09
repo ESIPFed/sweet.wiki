@@ -125,20 +125,22 @@ When mappings are made to these unversioned resources, it is understood that the
 
 Special note about unversioned ontologies: If an unversioned ontology is requested, ideally the user should receive the ontology containing all its terms (including deprecated terms), with the terms presented in unversioned form. This allows convenient mappings to be created to all the unversioned terms of an ontology. However, many repositories, like ESIP's COR, will simply return the most recent version of the ontology.
 
-# IRI Construction for Ontologies: Backus-Nauer Specification
+# IRI Construction for Ontologies: Backus-Naur Specification
 
 **_NOTE: This content has not yet been updated to match the above content._**
 
-## Backus-Nauer of Ontology IRI
+## Backus-Naur of Ontology IRI
 
-In Backus-Nauer form, the ontology resource specification is represented as follows:
+In Backus-Naur form, the ontology resource specification is represented as follows:
 
+```
 <MMI-IRI> ::= “http://” <hostdomain> “/” <ontologiesRoot> “/”
 <authority> "/" <version> “/” <resourceType> ".owl"
 
 <version> := <ShortISO8601> | <NumberVersion>
 <ShortISO8601> := <YYYYMM> | <YYYYMMDD> | <YYYYMMDD.hh> | <YYYYMMDD.hhmm> | <YYYYMMDD.hhmmss>
 <NumberVersion> := <MajorVersionNumber> “.” <RevisionNumber>
+```
 
 In these schemes (and the ones in the following section), the following explanations hold:
 
@@ -155,11 +157,13 @@ In these schemes (and the ones in the following section), the following explanat
 
 ## Backus-Nauer of Term IRI
 
-In Backus-Nauer form, this is represented as follows:
+In Backus-Naur form, this is represented as follows:
 
+```
 <MMI-IRI> ::= “http://” <hostdomain> “/” <ontologiesRoot> “/”
 <authority> "/" <version> “/” <resourceType> "/" <shortName>
 
 <version> := <ShortISO8601> | <NumberVersion>
 <ShortISO8601> := <YYYYMM> | <YYYYMMDD> | <YYYYMMDDThh> | <YYYYMMDDThhmm> | <YYYYMMDDThhmmss>
 <NumberVersion> := <MajorVersionNumber> “.” <RevisionNumber>
+```
