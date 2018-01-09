@@ -144,18 +144,19 @@ In Backus-Naur form, the ontology resource specification is represented as follo
 
 In these schemes (and the ones in the following section), the following explanations hold:
 
-    hostdomain is the URL owned by the administering authority of the repository, and typically resolves to the server hosting the ontology. For example: mmisw.org
-    ontologiesRoot is the node of the host that serves as the base of the ontologies; typically it is a directory where the ontologies live. For example: /ont
-    authority is a code representing an administrative authority responsible for the particular set of terms. This may be the repository authority, or may be a different authority on whose behalf the repository is acting. For example: 'mmi' or 'cf' may be appropriate authority values. The authority is meant to provide a reference to the actual authority, not be a one-to-one mapping with the authority. There may be multiple authorities in a given organization: noaa, noaa1, noaa_dif, and so on.
-    version represents the publication timestamp (or part of it) of the resource or a version control number; the MMI default will be a publication date/time in ISO8601 form.
-    resourceType is the type of objects that are being represented by the vocabulary (as categorized by the vocabulary authority). Some examples are parameter, ucum_units, agu_index_terms and mmi_platforms. The authority may or may not be reflected in this term, which often is effectively the name of the ontology file.
-    Additional disambiguation may be necessary for a resourceType, for example for different types of files dealing with the same resource type, or multiple organizations dealing with that resource:
-        Disambiguation term: If the file name conflicts with another, add a number or term to distinguish it, for example '_01' or '_marine':
+* `hostdomain` is the URL owned by the administering authority of the repository, and typically resolves to the server hosting the ontology. For example: mmisw.org
+* `ontologiesRoot` is the node of the host that serves as the base of the ontologies; typically it is a directory where the ontologies live. For example: /ont
+* `authority` is a code representing an administrative authority responsible for the particular set of terms. This may be the repository authority, or may be a different authority on whose behalf the repository is acting. For example: 'mmi' or 'cf' may be appropriate authority values. The authority is meant to provide a reference to the actual authority, not be a one-to-one mapping with the authority. There may be multiple authorities in a given organization: noaa, noaa1, noaa_dif, and so on.
+* `version` represents the publication timestamp (or part of it) of the resource or a version control number; the MMI default will be a publication date/time in ISO8601 form.
+* `resourceType` is the type of objects that are being represented by the vocabulary (as categorized by the vocabulary authority). Some examples are parameter, ucum_units, agu_index_terms and mmi_platforms. The authority may or may not be reflected in this term, which often is effectively the name of the ontology file.
+
+Additional disambiguation may be necessary for a resourceType, for example for different types of files dealing with the same resource type, or multiple organizations dealing with that resource:
+* Disambiguation term: If the file name conflicts with another, add a number or term to distinguish it, for example '_01' or '_marine':
         http://mmisw.org/ont/mmi/20080701T022342/platform_marine.owl
-        Mapping files: If a file is a mapping file for a given resource type, append '_map' at the end of the name of the resourceType:
+* Mapping files: If a file is a mapping file for a given resource type, append '_map' at the end of the name of the resourceType:
         http://mmisw.org/ont/mmi/20080701T022342/platform_marine_map.owl
 
-## Backus-Nauer of Term IRI
+## Backus-Naur of Term IRI
 
 In Backus-Naur form, this is represented as follows:
 
