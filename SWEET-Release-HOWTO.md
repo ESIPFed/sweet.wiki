@@ -51,6 +51,7 @@ Please make a new entry at the [Community Announcements wiki page](https://githu
 As release manager it is absolutely down to you to ensure that as many people as possible know about the release. This involves, but is not limited to
  * esip-semanticweb@lists.esipfed.org
  * esip-all@lists.esipfed.org
+ * [esip-all Slack Channel](https://esip-all.slack.com/messages)
  * ESIP Monday announcements e.g. contact Annie Bryant Burgess with the release announcement
  * [Spatial Data on the Web Interest Group](https://w3c.github.io/sdw/)
  * [Spatial Data on the Web Working Group](https://www.w3.org/2015/spatial/wiki/Main_Page)
