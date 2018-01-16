@@ -60,4 +60,4 @@ As release manager it is absolutely down to you to ensure that as many people as
  * append new lists here...
 
 # Any problems?
-Contact Lewis John McGibbney at <lewis dot j dot mcgibbney at jpl dot nasa dot gov>
+Contact Lewis John McGibbney at lewis dot j dot mcgibbney at jpl dot nasa dot gov
