@@ -52,7 +52,10 @@ As release manager it is absolutely down to you to ensure that as many people as
  * esip-semanticweb@lists.esipfed.org
  * esip-all@lists.esipfed.org
  * ESIP Monday announcements e.g. contact Annie Bryant Burgess with the release announcement
- * possibly relevant W3C + OGC lists
+ * [Spatial Data on the Web Interest Group](https://w3c.github.io/sdw/)
+ * [Spatial Data on the Web Working Group](https://www.w3.org/2015/spatial/wiki/Main_Page)
+ * [agu-essi](https://groups.google.com/forum/#!forum/agu-essi)
+ * any other relevant W3C, OGC lists
  * append new lists here...
 
 # Any problems?
