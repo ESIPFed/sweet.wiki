@@ -18,9 +18,9 @@ Once you have done this assign all pending/open issues (if any exist) for the mi
 Next, make sure that the ```owl:versionInfo``` entry within each file appropriately matches the release version you are trying to make. The process of updating all of these can be done automatically with the following command
 ```
 $ cd sweet
-$ find . -name '*.ttl' -print0 | xargs -0 sed -i "" "s/owl:versionInfo \"3\"/owl:versionInfo \"3.0.0\"/g"
+$ find . -name '*.ttl' -print0 | xargs -0 sed -i "" "s/owl:versionInfo \"3.2.0\"/owl:versionInfo \"3.3.0\"/g"
 ```
-Basically, the above command prints out all Turtle files and then merely makes a string substitution to update the version number. Make sure you change the ```3``` and ```3.0.0``` to whatever the release version is you are trying to make.
+Basically, the above command prints out all Turtle files and then merely makes a string substitution to update the version number. Make sure you change the ```3.2.0``` and ```3.3.0``` to whatever the release version is you are trying to make.
 
 Once you have done this, commit the changes to master branch and push the changes to the remote origin master branch.
 
