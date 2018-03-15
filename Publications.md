@@ -75,4 +75,5 @@ Sinha AK, Zendel A, Brodaric B, Barnes C, Snoke A, Ludaescher B, et al. vol. 36,
 # 2003
 * Ontology development in the Semantic Web for Earth and Environmental Terminology (SWEET)
 Raskin RG, Pan MJ. Abstracts with Programs - Geological Society of America 2003;35:368.
+
 ...
