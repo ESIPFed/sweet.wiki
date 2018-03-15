@@ -1,4 +1,4 @@
-This page is our best effort to bring together publication involving SWEET. Entries are represented in reverse chronological order
+This page is our best effort to bring together publications involving SWEET. Entries are represented in reverse chronological order
 
 # 2018
  * [Semantic Web for Earth and Environmental Terminology (SWEET) 2018:Status, Future Development and Community Building](https://figshare.com/articles/McGibbneyL_sweet_20180110_pdf/5782122)
@@ -16,4 +16,51 @@ Line C. Pouchard, Ranjeet Devarakonda, Marcia Branstetter, and Natasha Noy. In P
 # 2014
  * [SWEET Ontology Coverage for Earth System Sciences](https://linepouchard.github.io/profile/publis/publis2014-15/Pub26119.pdf)
 Nick DiGuiseppe, Natasha Noy, Line Pouchard. Earth Science Informatics, Vol. 7. December 2014.
+
+# 2010
+* Semantic Integration in Geosciences. 
+Malik Z, Rezgui A, Medjahed B, Ouzzani M, Sinha AK. International Journal of Semantic Computing 2010;4:301–30.
+
+# 2009
+* Ontology of fractures. 
+Zhong J, Aydina A, McGuinness DL. Journal of Structural Geology 2009;31:251–9. doi:10.1016/j.jsg.2009.01.008.
+
+# 2008
+* Developing a modular hydrogeology ontology by extending the SWEET upper-level ontologies. 
+Tripathi A, Babaie HA. Computers & Geosciences 2008;34:1022–33.
+
+* Progress for Ontology of Fractures and Faults. 
+Zhong J, Aydin A, McGuinness D.  Menlo Park, CA: 2008.
+
+# 2007
+* A Volcano Erupts: Semantically Mediated Integration of Heterogeneous Volcanic and Atmospheric Data. 
+Fox P, McGuinness DL, Raskin R, Sinha K, West P, Zednik S, et al. Proceedings of the ACM first workshop on CyberInfrastructure: information management in eScience, Lisbon, Portugal: 2007, p. 1–6.
+
+* Semantic Integration of Heterogeneous Volcanic and Atmospheric Data. 
+McGuinness DL, Fox P, Sinha AK, Raskin R. In: Brady SR, Sinha AK, Gundersen LC, editors. Geoinformatics 2007—Abstracts, Reston, VA: USGS; 2007, p. 10–3.
+
+* Towards a Reference Plate Tectonics and Volcano Ontology for Semantic Scientific Data Integration. 
+Sinha AK, McGuinness DL, Fox P, Raskin R, Condie K, Stern R, et al. In: Brady SR, Sinha AK, Gundersen LC, editors. Geoinformatics 2007—Abstracts, Reston, VA: USGS; 2007, p. 43–6.
+
+# 2006
+* Development of ontologies for earth system science. 
+Raskin R. In: Sinha AK, editor. Geoinformatics: Data to Knowledge, Geological Society of America; 2006, p. 195–9.
+
+* Schema to ontology for igneous rocks. 
+Sinha AK, Zendel A, Brodaric B, Barnes C, Najdi J. In: Sinha AK, editor. Geoinformatics: Data to Knowledge, Geological Society of America; 2006, p. 169–82.
+
+* Designing a Modular Architecture for the Structural Geology Ontology. 
+Babaie HA, Oldow JS, Babaei A, Avé Lallemant HG, Watkinson AJ. In: Sinha AK, editor. Geoinformatics: Data to Knowledge, Geological Society of America; 2006, p. 269–82.
+
+# 2005
+* Knowledge Representation in the Semantic Web for Earth and Environmental Terminology (SWEET). 
+Raskin RG, Pan MJ. Computers & Geosciences 2005;31:1119–25. doi:10.1016/j.cageo.2004.12.004.
+
+# 2004
+* Developing disciplinary prototypes towards a national Earth science cyberinfrastructure; igneous rocks and plate tectonics. 
+Sinha AK, Zendel A, Brodaric B, Barnes C, Snoke A, Ludaescher B, et al. vol. 36, No 2, Geological Society of America Abstracts with Programs; 2004, p. 48.
+
+# 2003
+* Ontology development in the Semantic Web for Earth and Environmental Terminology (SWEET)
+Raskin RG, Pan MJ. Abstracts with Programs - Geological Society of America 2003;35:368.
 ...
