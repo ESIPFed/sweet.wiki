@@ -52,6 +52,12 @@ Sinha AK, Zendel A, Brodaric B, Barnes C, Najdi J. In: Sinha AK, editor. Geoinfo
 * Designing a Modular Architecture for the Structural Geology Ontology. 
 Babaie HA, Oldow JS, Babaei A, Avé Lallemant HG, Watkinson AJ. In: Sinha AK, editor. Geoinformatics: Data to Knowledge, Geological Society of America; 2006, p. 269–82.
 
+* Ontology Re-Engineering Use Case—Extending SWEET to Map Climate and Forecasting Vocabulary Terms.
+Ramachandran, Rahul, Sara Graves, and Rob Raskin. In Geoinformatics 2006—Abstracts, edited by Shailaja R. Brady, A. Krishna Sinha, and Linda C. Gundersen, 50. U.S. Geological Survey Scientific Investigations Report 2006–5201. Reston, VA: USGS, 2006.
+
+* Ontology Re-Engineering Use Case: Extending SWEET to Map Climate and Forecasting Vocabulary Terms.
+Ramachandran, R., S. Graves, and R. Raskin. In American Geophysical Union, Fall Meeting 2007, Abstract #IN43D-02, 2006.
+
 # 2005
 * Knowledge Representation in the Semantic Web for Earth and Environmental Terminology (SWEET). 
 Raskin RG, Pan MJ. Computers & Geosciences 2005;31:1119–25. doi:10.1016/j.cageo.2004.12.004.
