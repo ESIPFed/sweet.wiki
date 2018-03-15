@@ -24,7 +24,7 @@ Malik Z, Rezgui A, Medjahed B, Ouzzani M, Sinha AK. International Journal of Sem
 # 2009
 * Ontology of fractures. 
 Zhong J, Aydina A, McGuinness DL. Journal of Structural Geology 2009;31:251–9. doi:10.1016/j.jsg.2009.01.008.
-
+http://ntrs.nasa.gov/search.jsp?R=20050019521.
 # 2008
 * Developing a modular hydrogeology ontology by extending the SWEET upper-level ontologies. 
 Tripathi A, Babaie HA. Computers & Geosciences 2008;34:1022–33.
@@ -61,6 +61,12 @@ Ramachandran, R., S. Graves, and R. Raskin. In American Geophysical Union, Fall 
 # 2005
 * Knowledge Representation in the Semantic Web for Earth and Environmental Terminology (SWEET). 
 Raskin RG, Pan MJ. Computers & Geosciences 2005;31:1119–25. doi:10.1016/j.cageo.2004.12.004.
+
+* [Semantic-Web Technology: Applications at NASA.](http://drops.dagstuhl.de/opus/volltexte/2005/50/) 
+Ashish, Naveen. edited by Yannis Kalfoglou, Marco Schorlemmer, Michael Uschold, Amit Sheth, and Steffen Staab, 7. Dagstuhl Seminar Proceedings. Schloss Dagstuhl, Germany: Internationales Begegnungs- und Forschungszentrum fur Informatik (IBFI), 2005.
+
+* [NASA and the Semantic Web.](http://ntrs.nasa.gov/search.jsp?R=20050019521.) 
+Ashish, Naveen. Technical Report. Moffett Field, CA: NASA Ames Research Center, January 1, 2005.
 
 # 2004
 * Developing disciplinary prototypes towards a national Earth science cyberinfrastructure; igneous rocks and plate tectonics. 
