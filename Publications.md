@@ -1,8 +1,8 @@
 This page is our best effort to bring together publications involving SWEET. Entries are represented in reverse chronological order
 
 # 2018
+ * [Comparison and Evaluation of Ontologies for Units of Measurement](http://www.semantic-web-journal.net/system/files/swj1825.pdf)
  * [Semantic Web for Earth and Environmental Terminology (SWEET) 2018:Status, Future Development and Community Building](https://figshare.com/articles/McGibbneyL_sweet_20180110_pdf/5782122)
- * 
 
 # 2017
 
