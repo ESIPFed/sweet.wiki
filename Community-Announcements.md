@@ -18,6 +18,15 @@ Download
 You can download SWEET from the official SWEET Github releases page [2], please make sure to download the release with the 'Latest Release' tag. Additionally, SWEET is now also available as linked data via the ESIP Community Ontology Repository [3]. The changes/release report contained within this release can be viewed at the same Github download location from which you obtained the release itself.
  
 For further information on SWEET Community and Development please see [4]. This resource can also be used for community discussion as well as reporting technical issues.
+
+Subject Matter Experts WANTED!!!
+
+As a community, we've acknowledged that we need SMEs to ensure the accuracy and integrity of SWEET.
+General area of interest include 
+
+Integrative Topics; Natural Phenomena (Macroscale), Human Activity, Data, Faceted Topics, etc.
+
+Living Substances; Non-Living Substances, Physical Processes (Microscale), Earth Realm, Pysical Properties (Observation), Space, Time, Units, Numerics... and many many more. Please get in touch if you are interested.
  
 Many thanks to those who have contributed to this release.
  
