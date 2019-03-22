@@ -7,7 +7,7 @@ The Apache settings to dispatch requests against `http://sweetontology.net` are 
 ----
 ## COR-enabled dispatch of requests against `http://sweetontology.net`
 
-The Apache settings for purposes of resolving requests against `sweetontology.net` via COR are captured in `/etc/httpd/conf.d/sweetontology.conf` on the same GMU/ECITE server where the COR is deployed:
+The Apache settings for purposes of resolving requests against `sweetontology.net` via COR are captured in `/etc/httpd/conf.d/sweetontology.conf` on the same ESIP AWS instance where the COR is deployed:
 
 ```apache
 <VirtualHost *:80>
