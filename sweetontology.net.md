@@ -77,3 +77,5 @@ Server version: Apache/2.4.38 (Amazon)
 Server built:   Mar  6 2019 22:00:08
 ```
 Maybe something changed in the way Apache dispatch things(?)
+
+*Name resolution issue?* According to ping, cor.esipfed.org=34.216.150.176, but sweetontology.net=199.26.254.133
