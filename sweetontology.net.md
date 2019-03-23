@@ -42,7 +42,7 @@ The Apache settings for purposes of resolving requests against `sweetontology.ne
 
 > There is an issue serving the `RewriteRule /(.+) http://cor.esipfed.org/ont/api/v0/ont?iri=http://sweetontology.net/$1 [P,QSA,NE,L]` where any resource requested via sweetontology.net/some/resource is not being correctly serviced by COR at http://cor.esipfed.org/ont/api/v0/ont?iri=http://sweetontology.net/some/resource.
 
-**2019-03-23** (~9am PT)
+**2019-03-23** (am PT)
 
 `rw-rw-r-- 1 temp temp 1127 Feb 20  2018 /etc/httpd/conf.d/sweetontology.conf`
 
@@ -66,4 +66,14 @@ e29978cb25dc        franzinc/agraph:v6.1.1   "/bin/sh -c '/app/ag…"   7 weeks 
 
 In particular, the port setup `0.0.0.0:9090->8080/tcp` for the orr looks as expected.
 
-So, along with the apache conf, this all should be working ....
+So, along with the apache conf, this all should be working.
+
+**NOTE** According to apache's access_log and the orr's log, it seems that the request are not even being received by the ORR.
+
+Apache was recently updated on the machine:
+```
+$ /usr/sbin/httpd -v
+Server version: Apache/2.4.38 (Amazon)
+Server built:   Mar  6 2019 22:00:08
+```
+Maybe something changed in the way Apache dispatch things(?)
