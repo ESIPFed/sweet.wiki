@@ -86,16 +86,17 @@ And, according to nslookup, 34.216.150.176 resolves to the COR amazon machine (a
 
 ```
 $ nslookup 34.216.150.176
-Server:		134.89.10.10
-Address:	134.89.10.10#53
+Server:		172.30.0.2
+Address:	172.30.0.2#53
 
 Non-authoritative answer:
 176.150.216.34.in-addr.arpa	name = ec2-34-216-150-176.us-west-2.compute.amazonaws.com.
 
+Authoritative answers can be found from:
 
 $ nslookup 199.26.254.133
-Server:		134.89.10.10
-Address:	134.89.10.10#53
+Server:		172.30.0.2
+Address:	172.30.0.2#53
 
-** server can't find 133.254.26.199.in-addr.arpa: NXDOMAIN
+** server can't find 133.254.26.199.in-addr.arpa.: NXDOMAIN
 ```
