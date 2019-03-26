@@ -44,6 +44,8 @@ The Apache settings for purposes of resolving requests against `sweetontology.ne
 
 **2019-03-23** (am PT)
 
+Some quick checks:
+
 `rw-rw-r-- 1 temp temp 1127 Feb 20  2018 /etc/httpd/conf.d/sweetontology.conf`
 
 
@@ -54,7 +56,7 @@ $ sudo tail -f /var/log/httpd/error_log
 [Fri Mar 22 03:26:59.605530 2019] [proxy_http:error] [pid 13496] [client 104.175.85.226:56585] AH01114: HTTP: failed to make connection to backend: localhost, referer: http://cor.esipfed.org/
 ```
 
-But I'm unable to trigger any error here while trying to reload http://sweetontology.net/realmCryo/FastIce
+But I'm unable to trigger any error here while trying to reload http://sweetontology.net/realmCryo/FastIce on my browser.
 
 ```
 $ docker ps
@@ -68,7 +70,7 @@ In particular, the port setup `0.0.0.0:9090->8080/tcp` for the orr looks as expe
 
 So, along with the apache conf, this all should be working.
 
-**NOTE** According to apache's access_log and the orr's log, it seems that the request are not even being received by the ORR.
+**NOTE** According to apache's access_log and the orr's log, it seems that the requests are not even being received by the COR machine.
 
 Apache was recently updated on the machine:
 ```
@@ -78,4 +80,22 @@ Server built:   Mar  6 2019 22:00:08
 ```
 Maybe something changed in the way Apache dispatch things(?)
 
-*Name resolution issue?* According to ping, cor.esipfed.org=34.216.150.176, but sweetontology.net=199.26.254.133
+**Name resolution issue?** According to ping, cor.esipfed.org=34.216.150.176, but sweetontology.net=199.26.254.133.
+
+And, according to nslookup, 34.216.150.176 resolves to the COR amazon machine (as expected), but 199.26.254.133 does not resolve:
+
+```
+$ nslookup 34.216.150.176
+Server:		134.89.10.10
+Address:	134.89.10.10#53
+
+Non-authoritative answer:
+176.150.216.34.in-addr.arpa	name = ec2-34-216-150-176.us-west-2.compute.amazonaws.com.
+
+
+$ nslookup 199.26.254.133
+Server:		134.89.10.10
+Address:	134.89.10.10#53
+
+** server can't find 133.254.26.199.in-addr.arpa: NXDOMAIN
+```
