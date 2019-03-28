@@ -40,6 +40,8 @@ The Apache settings for purposes of resolving requests against `sweetontology.ne
 
 (Thread continued from https://github.com/ESIPFed/cor/blob/master/setup/setup-april-2018.md#2019-03-21)
 
+EDIT (2019-03-28): This issue has been fixed. It was externally caused by a domain name server misconfig. See email thread.
+
 > There is an issue serving the `RewriteRule /(.+) http://cor.esipfed.org/ont/api/v0/ont?iri=http://sweetontology.net/$1 [P,QSA,NE,L]` where any resource requested via sweetontology.net/some/resource is not being correctly serviced by COR at http://cor.esipfed.org/ont/api/v0/ont?iri=http://sweetontology.net/some/resource.
 
 **2019-03-23** (am PT)
