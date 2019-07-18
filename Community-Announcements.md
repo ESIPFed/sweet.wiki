@@ -3,7 +3,7 @@ This page acts as a collection of community-wide announcements for various reaso
 
 ## [RELEASE] SWEET Ontology Suite v3.2.0
 
-To: esip-all@lists.esipfed.org, esip-semanticweb@lists.esipfed.org, esip-all Slack channel, public-sdw-wg@w3.org
+To: esip-all@lists.esipfed.org; esip-semanticweb@lists.esipfed.org; esip-all Slack channel; public-sdwig@w3.org; geosemweb@lists.opengeospatial.org 
 
 Hello All,
  
