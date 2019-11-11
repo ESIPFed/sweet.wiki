@@ -15,6 +15,8 @@ Once you have done this assign all pending/open issues (if any exist) for the mi
  * click the box to highlight all open issues,
  * assign them to the new milestone (next development drive) you created above
 
+## Update all owl:versionInfo
+
 Next, make sure that the ```owl:versionInfo``` entry within each file appropriately matches the release version you are trying to make. The process of updating all of these can be done automatically with the following command
 ```
 $ cd sweet
@@ -23,6 +25,14 @@ $ find . -name '*.ttl' -print0 | xargs -0 sed -i "" "s/owl:versionInfo \"3.2.0\"
 Basically, the above command prints out all Turtle files and then merely makes a string substitution to update the version number. Make sure you change the ```3.2.0``` and ```3.3.0``` to whatever the release version is you are trying to make.
 
 Once you have done this, commit the changes to master branch and push the changes to the remote origin master branch.
+
+## Run robot reasoning
+The purpose here is to check that the ontology is not incoherent. This will become more valuable as SWEET is further axiomatized. You can therefore run [robot](https://github.com/ontodev/robot) as follows
+
+```
+$ robot reason --create-new-ontology-with-annotations true --exclude-tautologies structural -i sweetAll.ttl -r elk -o sweetAll.ttl
+```
+You should check the output and generated file for any inconsistencies, errors and the like.
 
 # Tag the release
 Creating an annotated tag in Git is simple. The easiest way is to specify ```-a``` when you run the tag command:
