@@ -50,7 +50,7 @@ To https://github.com/ESIPFed/sweet.git
 ```
 
 # Create the release 
-Now navigate to the [tags](https://github.com/ESIPFed/sweet/tags) area and click on the right hand side edit release notes for the version you are trying to release. From here, paste in a message which directs users to the issues related tot eh closed milestone for the release you are trying to make. An example can be seen at the [SWEET v3.0.0 release notes](https://github.com/ESIPFed/sweet/releases/tag/v3.0.0).
+Now navigate to the [tags](https://github.com/ESIPFed/sweet/tags) area and click on the right hand side edit release notes for the version you are trying to release. From here, paste in a message which directs users to the issues related to the closed milestone for the release you are trying to make. An example can be seen at the [SWEET v3.0.0 release notes](https://github.com/ESIPFed/sweet/releases/tag/v3.0.0).
 
 Once you have augmented the release notes, you can progress to make the official release from the same interface as the release notes e.g. Release.
 
