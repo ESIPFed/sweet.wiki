@@ -26,7 +26,7 @@ General area of interest include
 
 Integrative Topics; Natural Phenomena (Macroscale), Human Activity, Data, Faceted Topics, etc.
 
-Living Substances; Non-Living Substances, Physical Processes (Microscale), Earth Realm, Pysical Properties (Observation), Space, Time, Units, Numerics... and many many more. Please get in touch if you are interested.
+Living Substances; Non-Living Substances, Physical Processes (Microscale), Earth Realm, Physical Properties (Observation), Space, Time, Units, Numerics... and many many more. Please get in touch if you are interested.
  
 Many thanks to those who have contributed to this release.
  
