@@ -1,6 +1,13 @@
 This page describes how, if you so wish, you can be recognized for your contributions to SWEET.
 
-Put simply, for anything you contribute, please populate the ontology metadata with the following Turtle snippet editing it with your own details. Note, you can see both a ```dcterms:creator``` and ```dcterms:contributor``` noted below. Please edit accordingly.
+# Nano-crediting
+We like to nano-credit all contributors. If you're changing SWEET e.g. adding a Class, make sure to add the full URL of your your ORCID as the value of one `dc:creator` (http://purl.org/dc/elements/1.1/creator) annotation property. Also add in a `dc:date` (http://purl.org/dc/elements/1.1/date) annotation property to keep track of when the term was created.
+
+ENVO also has some very useful documentation for [Configuring Protégé for nano-crediting](https://github.com/EnvironmentOntology/envo/wiki/Adding-classes-to-ENVO#configuring-prot%C3%A9g%C3%A9-for-nano-crediting)
+
+# Verbose crediting
+
+Put simply, for anything substantial you contribute e.g. a new ontology file, please populate the ontology metadata with the following Turtle snippet editing it with your own details. Note, you can see both a ```dcterms:creator``` and ```dcterms:contributor``` noted below. Please edit accordingly.
 
 ```
   dcterms:creator [
