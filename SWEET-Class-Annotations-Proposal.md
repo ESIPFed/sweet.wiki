@@ -13,3 +13,4 @@ dprepr:Dataset rdf:type owl:Class ;
                    dct:created "2019-08-16T11:35:21.06Z"^^xsd:dateTimeStamp ;
              ] .
 ```
+* We need to clarify how to support multiple definitions e.g. one from DBPedia and one from Wikidata
