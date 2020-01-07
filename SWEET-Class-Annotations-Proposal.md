@@ -1,5 +1,10 @@
 # Introduction
-....
+This page contains information relating to SWEET Class-level annotations. In laymans speak, this simply provides guidance for how one would annotate contributions to SWEET.
+
+This is useful for a few reasons,
+1. It enables people to be [nano-credited](https://github.com/ESIPFed/sweet/wiki/Recognition-of-SWEET-Contributors#nano-crediting) for their contributions.
+2. It facilitates richer provenance tracking for all contributions, this is to say it answers the 'how' and 'why' questions behind the knowledge resource being what it is.
+3. It provides historical context to future SWEET developers in that they will better understand who did what when and for what reasons.
 
 # Proposed annotation solution
 ```
