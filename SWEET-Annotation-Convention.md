@@ -1,5 +1,5 @@
 # Introduction
-This page contains information relating to SWEET Class-level annotations. In laymans speak, this simply provides guidance for how one would provide annotations for contributions in SWEET.
+This page defines conventions for file and class-level SWEET annotations In laymans speak, this simply provides guidance for how one would provide annotations for contributions in SWEET.
 
 This is useful for a few reasons,
 1. It enables people to be [nano-credited](https://github.com/ESIPFed/sweet/wiki/Recognition-of-SWEET-Contributors#nano-crediting) for their contributions.
