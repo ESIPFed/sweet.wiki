@@ -69,3 +69,37 @@ soreag:GeologicFeature rdf:type owl:Class ;
 In this example the `skos:definition` is defined as a string literal (as oppose to a complex collection). Additionally, as this is a class update as opposed to creation, the convention enforces use of `dcterms:contributor`.
 
 * We need to clarify how to support multiple definitions e.g. one from DBPedia and one from Wikidata
+
+
+# Update an existing class acknowledging a person as the contributor
+```
+#@prefix dcterms: <http://purl.org/dc/terms/> .
+#@prefix owl: <http://www.w3.org/2002/07/owl#> .
+#@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+#@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+#@prefix sdo: <https://schema.org/> .
+#@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+#@prefix soreag: <http://sweetontology.net/realmGeol/GeologicFeature> .
+#@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+###  http://sweetontology.net/realmGeol/GeologicFeature
+soreag:GeologicFeature rdf:type owl:Class ;
+                     rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                       owl:onProperty sorel:hasRealm ;
+                                       owl:allValuesFrom sorea:Geosphere
+                                     ] ;
+                     dcterms:contributor [
+                        a sdo:Person ;
+                        sdo:name "Nick Car" ;
+                        sdo:affiliation [ a sdo:Organization;
+                                          sdo:name "name of organization";
+                                          sdo:identifier "appropriate ROR or other URI" 
+                                         ]; 
+                        sdo:identifier <http://orcid.ord....> ;
+                        dcterms:dateModified "2020-10-27" ;
+                        sdo:description  "remove subclass from sorea:Realm"
+                     ] ;                                     
+                     
+.... snip  .
+```
+The contributor content could all be done with dc and dcterms vocabulary. I'm not sure what we gain by using the sdo elements. 
