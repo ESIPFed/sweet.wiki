@@ -2,7 +2,7 @@
 This page acts as a collection of community-wide announcements, typically related to the SWEET ontology.
 
 ## [RELEASE] SWEET Ontology Suite v3.5.0
-to: To: esip-all@lists.esipfed.org; esip-semantictech@lists.esipfed.org; public-sdwig@w3.org; geosemweb@lists.opengeospatial.org
+to: [pending]
 
 Dear Colleagues,
 
